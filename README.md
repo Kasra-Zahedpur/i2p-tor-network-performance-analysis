@@ -21,8 +21,6 @@ This research paper presents a technical evaluation of the network architectures
 └── README.md
 ```
 
-*(Adjust folder/file names to match what you actually include — see suggestions below.)*
-
 ## Background
 
 Peer-to-peer (P2P) anonymity networks like **I2P (Invisible Internet Project)** and **Tor (The Onion Router)** provide anonymous communication by routing traffic through multiple intermediary nodes, but they take fundamentally different architectural approaches:
@@ -64,8 +62,6 @@ These differing designs have direct implications for performance, which this stu
    - Download files of increasing size (50 KB–1 MB) and record throughput
 4. Repeat tests alternating between direct connection, Tor, and I2P for comparison.
 5. Aggregate results and compute mean, median, and quartile statistics.
-
-*(Include your actual scripts/data in the repo so this section reflects what's reproducible from the code you have.)*
 
 ## Future Work
 
